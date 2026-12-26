@@ -1,0 +1,20 @@
+# AK1
+
+> Arabic-first phone comparison for Egypt: specs and prices for phones in Egypt, side-by-side comparison, pros and cons, and prices read from Egyptian shops with the date each was read. The site does not sell phones.
+
+## Pages
+
+- [Home and full phone list](https://ak1-phones.pages.dev/)
+- [Sitemap with every phone page](https://ak1-phones.pages.dev/sitemap.xml)
+
+## Example phone pages
+
+- [Samsung Galaxy A18](https://ak1-phones.pages.dev/phone/samsung-galaxy-a18/)
+- [Samsung Galaxy S26 FE 5G](https://ak1-phones.pages.dev/phone/samsung-galaxy-s26-fe-5g/)
+- [Xiaomi Redmi Note 17 Pro 5G](https://ak1-phones.pages.dev/phone/xiaomi-redmi-note-17-pro-5g/)
+- [vivo V80 5G](https://ak1-phones.pages.dev/phone/vivo-v80-5g/)
+
+## Notes
+
+- Prices are Egyptian pounds, from Egyptian shops, and change at any time.
+- Each phone page lists specs, pros and cons, and shop prices where we hold them.

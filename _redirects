@@ -1,0 +1,85 @@
+# Renames and merges, 12 Dec 2026: old address kept alive with a 301.
+/phone/xiaomi-redmi-note-17-pro-refresh-china/ /phone/xiaomi-redmi-note-17-pro-china/ 301
+/phone/xiaomi-redmi-note-17-pro-refresh-china /phone/xiaomi-redmi-note-17-pro-china/ 301
+/phone/xiaomi-redmi-note-17-pro-refresh-5g-china/ /phone/xiaomi-redmi-note-17-pro-china/ 301
+/phone/xiaomi-redmi-note-17-pro-refresh-5g-china /phone/xiaomi-redmi-note-17-pro-china/ 301
+/phone/xiaomi-redmi-note-17-pro-5g-china/ /phone/xiaomi-redmi-note-17-pro-china/ 301
+/phone/xiaomi-redmi-note-17-pro-5g-china /phone/xiaomi-redmi-note-17-pro-china/ 301
+/phone/vivo-y32-2026/ /phone/vivo-y32/ 301
+/phone/vivo-y32-2026 /phone/vivo-y32/ 301
+/phone/honor-win2-rt-5g/ /phone/honor-win-rt2/ 301
+/phone/honor-win2-rt-5g /phone/honor-win-rt2/ 301
+/phone/honor-x9e-s-5g/ /phone/honor-x9e-s/ 301
+/phone/honor-x9e-s-5g /phone/honor-x9e-s/ 301
+# Old duplicate slug, merged into the phone it duplicates.
+/phone/apple-iphone-air-2/ /phone/apple-iphone-air/ 301
+/phone/apple-iphone-air-2 /phone/apple-iphone-air/ 301
+
+# l1324 renamed on 12 Dec: the maker calls it 荣耀600 超级版 and its spec page matches the record.
+/phone/honor-600-5g-china/ /phone/honor-600-super-edition/ 301
+/phone/honor-600-5g-china /phone/honor-600-super-edition/ 301
+# l479 renamed 13 Dec: Apple calls it iPhone Duo; the record said Duo Fold, which is not a product name.
+/phone/apple-iphone-duo-fold/ /phone/apple-iphone-duo/ 301
+/phone/apple-iphone-duo-fold /phone/apple-iphone-duo/ 301
+# l523 retired 17 Dec: it duplicated l2222. mi.com global publishes one REDMI 17 (4G) and one
+# REDMI 17 5G, and l523 carried the 4G sheet; the 5G is its own record, l522.
+/phone/xiaomi-redmi-17/ /phone/xiaomi-redmi-17-4g/ 301
+/phone/xiaomi-redmi-17 /phone/xiaomi-redmi-17-4g/ 301
+# l364 retired 20 Dec: its evidence page is the Galaxy Z Fold8 page, whose slug was the pre-launch
+# name. Samsung ships that device as the Z Fold8, so the old address keeps whatever it earned with a 301.
+/phone/samsung-galaxy-z-fold-wide-5g/ /phone/samsung-galaxy-z-fold8/ 301
+/phone/samsung-galaxy-z-fold-wide-5g /phone/samsung-galaxy-z-fold8/ 301
+
+# /phones/ has no page in this tree and no route in the app, so the host fallback served whatever index.html
+# was there (parent, 25 Dec: a visitor saw a 404 view over a full catalogue). The catalogue lives at /, so the
+# alias goes there with a 301.
+/phones/ / 301
+/phones / 301
+# No catch-all rewrite on purpose: Pages already falls back to index.html for client routes,
+# and a catch-all turned every missing /ph/<slug>.webp into a 200 HTML page. ph/404.html
+# (written below) makes a missing photo a real 404 without touching the app's own routes.
+
+# Comparison pages retired: the pair can no longer be built, so the URL goes to the index.
+# no rule, the page is in this build: honor-x8c-vs-oppo-reno13-f, honor-x8d-vs-oppo-reno13-f, motorola-edge-60-fusion-vs-nothing-phone-2a, nothing-phone-2a-vs-nothing-phone-3a, nothing-phone-2a-vs-nothing-phone-3a-pro, nothing-phone-2a-vs-oppo-a6-pro-5g, nothing-phone-2a-vs-realme-15-5g, nothing-phone-2a-vs-tecno-camon-50-pro-5g, oppo-a6t-4g-vs-oppo-reno13-f, oppo-a6t-5g-vs-oppo-reno13-f, oppo-reno13-f-vs-xiaomi-redmi-note-17-5g
+/compare/honor-play20a-vs-honor-x7/ /compare/ 301
+/compare/honor-play20a-vs-honor-x7 /compare/ 301
+/compare/honor-x5c-plus-vs-honor-x7/ /compare/ 301
+/compare/honor-x5c-plus-vs-honor-x7 /compare/ 301
+/compare/honor-x5c-plus-vs-honor-x7b/ /compare/ 301
+/compare/honor-x5c-plus-vs-honor-x7b /compare/ 301
+/compare/honor-x6e-vs-honor-x7b/ /compare/ 301
+/compare/honor-x6e-vs-honor-x7b /compare/ 301
+/compare/honor-x7-vs-itel-a80/ /compare/ 301
+/compare/honor-x7-vs-itel-a80 /compare/ 301
+/compare/honor-x7-vs-oppo-a5-4g/ /compare/ 301
+/compare/honor-x7-vs-oppo-a5-4g /compare/ 301
+/compare/honor-x7-vs-realme-c75x/ /compare/ 301
+/compare/honor-x7-vs-realme-c75x /compare/ 301
+/compare/honor-x7-vs-samsung-galaxy-a08/ /compare/ 301
+/compare/honor-x7-vs-samsung-galaxy-a08 /compare/ 301
+/compare/honor-x7b-vs-tecno-camon-slim-4g/ /compare/ 301
+/compare/honor-x7b-vs-tecno-camon-slim-4g /compare/ 301
+/compare/honor-x7b-vs-tecno-spark-50-4g/ /compare/ 301
+/compare/honor-x7b-vs-tecno-spark-50-4g /compare/ 301
+/compare/honor-x7b-vs-xiaomi-redmi-15c-4g/ /compare/ 301
+/compare/honor-x7b-vs-xiaomi-redmi-15c-4g /compare/ 301
+/compare/honor-x7e-plus-vs-honor-x9a/ /compare/ 301
+/compare/honor-x7e-plus-vs-honor-x9a /compare/ 301
+/compare/honor-x8c-vs-honor-x9a/ /compare/ 301
+/compare/honor-x8c-vs-honor-x9a /compare/ 301
+/compare/honor-x9a-vs-oppo-reno13-f/ /compare/ 301
+/compare/honor-x9a-vs-oppo-reno13-f /compare/ 301
+/compare/honor-x9a-vs-vivo-y500/ /compare/ 301
+/compare/honor-x9a-vs-vivo-y500 /compare/ 301
+/compare/honor-x9a-vs-xiaomi-redmi-note-17-5g/ /compare/ 301
+/compare/honor-x9a-vs-xiaomi-redmi-note-17-5g /compare/ 301
+/compare/motorola-edge-60-vs-nothing-phone-2a/ /compare/ 301
+/compare/motorola-edge-60-vs-nothing-phone-2a /compare/ 301
+/compare/nothing-phone-2a-vs-realme-16-5g/ /compare/ 301
+/compare/nothing-phone-2a-vs-realme-16-5g /compare/ 301
+/compare/nothing-phone-2a-vs-vivo-v60-lite-5g/ /compare/ 301
+/compare/nothing-phone-2a-vs-vivo-v60-lite-5g /compare/ 301
+/compare/nothing-phone-2a-vs-xiaomi-redmi-note-15-5g-global/ /compare/ 301
+/compare/nothing-phone-2a-vs-xiaomi-redmi-note-15-5g-global /compare/ 301
+/compare/nothing-phone-2a-vs-xiaomi-redmi-note-15-pro-5g-global/ /compare/ 301
+/compare/nothing-phone-2a-vs-xiaomi-redmi-note-15-pro-5g-global /compare/ 301
