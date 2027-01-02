@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ak1-phones.pages.dev/sitemap.xml
